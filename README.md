@@ -1,6 +1,6 @@
 # Nuxt 4 SEO Optimization Guide (2026)
 
-This demo Nuxt 4 application accompanies the tutorial on [Djamware]().
+This demo Nuxt 4 application accompanies the tutorial on [Djamware](https://www.djamware.com/post/6985dabb6a0634337b1eaec3/nuxt-4-seo-optimization-guide-2026-edition).
 
 ## Features
 
